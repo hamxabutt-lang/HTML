@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fee Challan | Green Valley School</title>
+    <link rel="stylesheet" href="Home.css">
+    <link rel="stylesheet" href="fee-challan.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <h1>Green Valley School</h1>
+</header>
+
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="School Logo.png" class="logo">
+    </div>
+    <div class="nav-right">
+        <a href="login.html" class="nav-btn">Login</a>
+        <a href="Signup_choice.html" class="nav-btn secondary">Sign Up</a>
+    </div>
+</nav>
+
+<div class="main-container">
+    <section class="fee-challan-section">
+        <h2 class="section-title">Generate Fee Challan</h2>
+        <form class="fee-challan-form">
+            <div class="form-group">
+                <label for="studentName">Name</label>
+                <input type="text" id="studentName" name="studentName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="grade">Select Grade</label>
+                <select id="grade" name="grade" required>
+                    <option value="">Select Grade</option>
+                    <option>Playgroup</option>
+                    <option>Nursery</option>
+                    <option>KG</option>
+                    <option>Grade 1</option>
+                    <option>Grade 2</option>
+                    <option>Grade 3</option>
+                    <option>Grade 4</option>
+                    <option>Grade 5</option>
+                    <option>Grade 6</option>
+                    <option>Grade 7</option>
+                    <option>Grade 8</option>
+                    <option>Grade 9</option>
+                    <option>Grade 10</option>
+                    <option>O-Levels</option>
+                    <option>A-Levels</option>
+                </select>
+            </div>
+
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="transport" name="transport">
+                <span>School Transport</span>
+            </div>
+
+            <button type="button" class="challan-btn">Get Fee Challan</button>
+        </form>
+    </section>
+</div>
+
+<footer class="footer">
+    <div class="contact">
+        <h3>Contact Us</h3>
+        <p>Email: info@greenvalleyschool.edu</p>
+        <p>Phone: +1 555 834 7621</p>
+    </div>
+    <p>© 2025 Green Valley School. All rights reserved.</p>
+</footer>
+
+<script src="fee-challan.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+.mission-title {
+    text-align: center;
+    margin: 80px 0 40px 0;
+    font-size: 28px;
+    color: #1e3c72;
+}
+
+.mission-statement {
+    max-width: 900px;
+    margin: 0 auto 80px auto;
+    padding: 0 20px;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: center;
+    color: #333333;
+}
+
+.mission-values-goals {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto 200px auto;
+    padding: 0 40px;
+    gap: 40px;
+}
+
+.mission-values-goals .values,
+.mission-values-goals .goals {
+    width: 50%;
+}
+
+.mission-values-goals .values {
+    border-right: 2px solid #2a5298;
+    padding-right: 30px;
+}
+
+.mission-values-goals .goals {
+    padding-left: 30px;
+}
+
+.mission-values-goals h3 {
+    color: #2a5298;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.mission-values-goals ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    font-size: 16px;
+    color: #444444;
+}
+
+.mission-values-goals ul li {
+    margin-bottom: 12px;
+}

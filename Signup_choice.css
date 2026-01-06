@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    background:
+        linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,1) 60%),
+        url(School.png) no-repeat center center;
+    background-size: cover;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 50px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-right: 90px;
+}
+
+.header {
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #2a5298;
+}
+
+.header p {
+    font-size: 16px;
+    color: #2a5298;
+    opacity: 0.9;
+}
+
+main h2 {
+    font-size: 26px;
+    color: #2a5298;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+main p {
+    font-size: 15px;
+    color: #2a5298;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.role-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.role-card {
+    text-decoration: none;
+    padding: 18px;
+    border-radius: 8px;
+    border: 2px solid #2a5298;
+    color: #2a5298;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.role-card h3 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.role-card p {
+    font-size: 14px;
+    color: #2a5298;
+}
+
+.role-card:hover {
+    background-color: #2a5298;
+    color: #ffffff;
+}
+
+.role-card:hover p {
+    color: #e6e6e6;
+}
+
+.footer {
+    font-size: 13px;
+    opacity: 0.8;
+    text-align: center;
+}
